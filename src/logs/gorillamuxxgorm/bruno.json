@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "gorillamuxxgorm",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

@@ -1,0 +1,28 @@
+meta {
+  name: add_product
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8007/products
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "name": "ThinkPad X",
+    "price": 1000,
+    "available": true
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
